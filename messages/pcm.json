@@ -27,15 +27,17 @@
     "learnMore": "How e dey work?",
     "signInFirst": "Abeg sign in first.",
     "updateAvailable": "New version of SorobanPool don ready.",
-    "refreshToUpdate": "Refresh to update am",
-    "updateBannerLabel": "App update notification",
-    "dismiss": "Dismiss",
+    "refreshToUpdate": "Reload to update am",
+    "updateBannerLabel": "Notice say app update dey",
+    "dismiss": "Close",
     "error": "Something don spoil. Abeg try again.",
     "helpLink": "Help",
     "updateAvailableDetail": "E don already save for your phone. If you reload am, e no go chop extra data.",
     "updateFormWarning": "You dey fill form now. Finish am and save first, or reload anyhow.",
     "reloadAnyway": "Reload anyhow",
-    "keepEditing": "Continue to dey fill"
+    "keepEditing": "Continue to dey fill",
+    "discard": "Discard",
+    "restore": "Restore"
   },
   "trust": {
     "message": "Your money dey safe. Supplier go only collect pay after goods don reach. If people no join reach target, we go return all your money back by itself."
@@ -198,6 +200,8 @@
     "shareText": "Join our group buy: {product}. Price now na {price} per unit. {link}",
     "copyLink": "Copy link",
     "linkCopied": "Link don copy",
+    "copyFailed": "Couldn't copy the link. Copy it from the box below.",
+    "copyManually": "Copy this link:",
     "pickup": "I don collect",
     "pickupDone": "Thank you! You don collect.",
     "pickupReady": "Your goods don ready: come collect {count} units.",
@@ -252,7 +256,16 @@
     "leaveGuardStay": "Stay for payment",
     "leaveGuardLeave": "Leave anyway",
     "urgentNearBreak": "{count, plural, one {Just # more unit make price drop} other {Just # more units make price drop}}",
-    "tierNow": "You dey here"
+    "tierNow": "You dey here",
+    "withdrawLockExplanation": "Withdrawal fit lock before pool close. When pool close, e no mean say withdrawal go open; contract go still check pool status and price tier.",
+    "editCommitment": "Edit units",
+    "newUnitsLabel": "New units",
+    "paidLabel": "Paid",
+    "withdrawCommitment": "Withdraw",
+    "withdrawConfirmBody": "Your paid amount will be refunded and you will leave the pool.",
+    "withdrawConfirmTitle": "Withdraw commitment?",
+    "withdrawLock": "Withdrawals are locked as the deadline approaches to protect price tiers for other members.",
+    "yourCommitment": "Your commitment"
   },
   "organize": {
     "title": "Organize group buy",
@@ -340,7 +353,9 @@
       "resultReputationNote": "Dem don record this cancellation for your organizer history.",
       "backToPools": "Go back to my pools",
       "viewHistory": "Check history"
-    }
+    },
+    "poolDescriptionLabel": "Pool description",
+    "poolTitleLabel": "Pool title"
   },
   "settings": {
     "title": "Settings",
@@ -1318,5 +1333,11 @@
     "fair": "Network manage",
     "good": "Network good",
     "saveData": "Save data mode"
+  },
+  "offerLeaveGuard": {
+    "title": "Comot without saving?",
+    "body": "If you leave, your offer changes go lost.",
+    "stay": "Continue editing",
+    "leave": "Discard changes"
   }
 }

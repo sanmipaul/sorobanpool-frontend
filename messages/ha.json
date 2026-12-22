@@ -35,7 +35,9 @@
     "updateAvailableDetail": "An riga an ajiye shi a wayarka. Sake lodawa ba zai ci ƙarin data ba.",
     "updateFormWarning": "Kana cike wani fom. Gama ka ajiye da farko, ko ka sake loda ko ta yaya.",
     "reloadAnyway": "Sake loda ko ta yaya",
-    "keepEditing": "Ci gaba da gyara"
+    "keepEditing": "Ci gaba da gyara",
+    "discard": "Discard",
+    "restore": "Restore"
   },
   "trust": {
     "message": "Kudi na cikin aminci. Ana biyan mai samarwa ne kawai idan kaya sun iso. Idan rukunin bai cika ba, ana mayar muku da kudaden ku kai tsaye."
@@ -195,6 +197,8 @@
     "shareText": "Join our group buy: {product}. Price now {price} per unit. {link}",
     "copyLink": "Copy link",
     "linkCopied": "Link copied to clipboard",
+    "copyFailed": "Couldn't copy the link. Copy it from the box below.",
+    "copyManually": "Copy this link:",
     "pickup": "I've collected",
     "pickupDone": "Thanks! Collected.",
     "pickupReady": "Your goods are ready: collect {count} units.",
@@ -252,7 +256,16 @@
     "tierNow": "You are here",
     "progressLabel": "Progress to the minimum",
     "refundRightNow": "Right now ({count, plural, one {# unit} other {# units}})",
-    "refundUnitsNeeded": "{count, plural, one {# more unit} other {# more units}} needed"
+    "refundUnitsNeeded": "{count, plural, one {# more unit} other {# more units}} needed",
+    "withdrawLockExplanation": "Ana iya kulle cirewa kafin tafkin ya rufe. Rufewa ba ta tabbatar da buɗe cirewa ba; kwangila tana duba yanayi da matakin farashi.",
+    "editCommitment": "Edit units",
+    "newUnitsLabel": "New units",
+    "paidLabel": "Paid",
+    "withdrawCommitment": "Withdraw",
+    "withdrawConfirmBody": "Your paid amount will be refunded and you will leave the pool.",
+    "withdrawConfirmTitle": "Withdraw commitment?",
+    "withdrawLock": "Withdrawals are locked as the deadline approaches to protect price tiers for other members.",
+    "yourCommitment": "Your commitment"
   },
   "organize": {
     "title": "Organize a group buy",
@@ -340,7 +353,9 @@
       "resultReputationNote": "An rubuta wannan sokewa a tarihin mai shiryawa.",
       "backToPools": "Koma zuwa rukunaina",
       "viewHistory": "Duba tarihi"
-    }
+    },
+    "poolDescriptionLabel": "Pool description",
+    "poolTitleLabel": "Pool title"
   },
   "settings": {
     "title": "Saituna",
@@ -1318,5 +1333,11 @@
     "fair": "Intanet yana da kyau kaɗan",
     "good": "Intanet yana da kyau",
     "saveData": "Adana data"
+  },
+  "offerLeaveGuard": {
+    "title": "A bar canje-canjen da ba a ajiye ba?",
+    "body": "Canje-canjen tayinka za su ɓace idan ka fita.",
+    "stay": "Ci gaba da gyarawa",
+    "leave": "Bar canje-canjen"
   }
 }

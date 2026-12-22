@@ -35,7 +35,9 @@
     "updateAvailableDetail": "A ti fi pamọ́ sórí fóònù rẹ. Tún un ṣí kò ní lo àfikún data.",
     "updateFormWarning": "O ní fọ́ọ̀mù kan tí o ń kọ. Parí kí o sì fi pamọ́ ná, tàbí kí o tún un ṣí.",
     "reloadAnyway": "Tún un ṣí bẹ́ẹ̀",
-    "keepEditing": "Máa bá a lọ"
+    "keepEditing": "Máa bá a lọ",
+    "discard": "Discard",
+    "restore": "Restore"
   },
   "trust": {
     "message": "A fi owó rẹ pamọ́ láìléwu. A máa sanwó fún olùpèsè lẹ́yìn tí ẹrù bá dé nìkan. Tí àwọn ènìyàn kò bá pé, a máa dá gbogbo owó rẹ padà láìdúró."
@@ -195,6 +197,8 @@
     "shareText": "Join our group buy: {product}. Price now {price} per unit. {link}",
     "copyLink": "Copy link",
     "linkCopied": "Link copied to clipboard",
+    "copyFailed": "Couldn't copy the link. Copy it from the box below.",
+    "copyManually": "Copy this link:",
     "pickup": "I've collected",
     "pickupDone": "Thanks! Collected.",
     "pickupReady": "Your goods are ready: collect {count} units.",
@@ -252,7 +256,16 @@
     "tierNow": "You are here",
     "progressLabel": "Progress to the minimum",
     "refundRightNow": "Right now ({count, plural, one {# unit} other {# units}})",
-    "refundUnitsNeeded": "{count, plural, one {# more unit} other {# more units}} needed"
+    "refundUnitsNeeded": "{count, plural, one {# more unit} other {# more units}} needed",
+    "withdrawLockExplanation": "A lè dènà ìyọkúrò ṣáájú kí adágún tó parí. Píparí kò dájú pé ìyọkúrò yóò ṣí; kọ́ńtíràkì tún máa ṣàyẹ̀wò ipò àti ipele iye.",
+    "editCommitment": "Edit units",
+    "newUnitsLabel": "New units",
+    "paidLabel": "Paid",
+    "withdrawCommitment": "Withdraw",
+    "withdrawConfirmBody": "Your paid amount will be refunded and you will leave the pool.",
+    "withdrawConfirmTitle": "Withdraw commitment?",
+    "withdrawLock": "Withdrawals are locked as the deadline approaches to protect price tiers for other members.",
+    "yourCommitment": "Your commitment"
   },
   "organize": {
     "title": "Organize a group buy",
@@ -340,7 +353,9 @@
       "resultReputationNote": "A ti kọ ìfagilee yìí sílẹ̀ nínú ìtàn olùdarí rẹ.",
       "backToPools": "Padà sí àwọn ẹgbẹ́ mi",
       "viewHistory": "Wo ìtàn"
-    }
+    },
+    "poolDescriptionLabel": "Pool description",
+    "poolTitleLabel": "Pool title"
   },
   "settings": {
     "title": "Àwọn ètò",
@@ -1318,5 +1333,11 @@
     "fair": "Ẹ̀rọ ayélujára dára díẹ̀",
     "good": "Ẹ̀rọ ayélujára dára",
     "saveData": "Ìfipamọ́ data"
+  },
+  "offerLeaveGuard": {
+    "title": "Fi àwọn àtúnṣe tí a kò fipamọ́ sílẹ̀?",
+    "body": "Àwọn àtúnṣe ọjà rẹ yóò sọnù tí o bá jáde.",
+    "stay": "Tẹ̀síwájú sí àtúnṣe",
+    "leave": "Fi àwọn àtúnṣe sílẹ̀"
   }
 }
